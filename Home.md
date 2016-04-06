@@ -1,1 +1,3 @@
 Welcome to the NinCore-API wiki!
+
+Note that the documentation here is based off the standard NinCore API implementation, [NinCore](https://github.com/martijn-heil/NinCore). Due to this, this documentation may not be 100% accurate for different implementations, but this only applies to the end result. For example, a different NinCore API implementation may send a slightly different message to the player upon `NinPlayer.sendError(String error)`, but this affects only the end result. All code written with the NinCore API should be compatible across different NinCore implementations.
