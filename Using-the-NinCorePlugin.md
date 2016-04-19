@@ -25,20 +25,3 @@ public class MyPlugin extends NinCorePlugin
     }
 }
 ```
-### Extra information
-When a plugin using the `NinCorePlugin` gets enabled, log messages like these are automaticly sent upon enable;
-```
-[05:02:56] [Server thread/INFO]: [MyPlugin] Enabling MyPlugin v1.3.2
-[05:02:56] [Server thread/INFO]: [MyPlugin] 
-[05:02:56] [Server thread/INFO]: [MyPlugin] ===== ENABLING MyPlugin v1.3.2 =====
-[05:02:56] [Server thread/INFO]: [MyPlugin] 
-[05:02:56] [Server thread/INFO]: [MyPlugin] Everything happening inside onEnableInner() goes here..
-[05:02:56] [Server thread/INFO]: [MyPlugin] Everything happening inside onEnableInner() goes here..
-[05:02:56] [Server thread/INFO]: [MyPlugin] Everything happening inside onEnableInner() goes here..
-[05:02:56] [Server thread/INFO]: [MyPlugin] Everything happening inside onEnableInner() goes here..
-[05:02:56] [Server thread/INFO]: [MyPlugin] Everything happening inside onEnableInner() goes here..
-[05:02:56] [Server thread/INFO]: [MyPlugin] 
-[05:02:56] [Server thread/INFO]: [MyPlugin] ===== SUCCESSFULLY ENABLED MyPlugin v1.3.2 =====
-[05:02:56] [Server thread/INFO]: [MyPlugin] 
-```
-The same goes for `onDisable` and `onLoad`.
