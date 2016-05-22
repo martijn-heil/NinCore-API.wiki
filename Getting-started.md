@@ -6,6 +6,10 @@ First add the repository;
     <repository>
         <id>jitpack.io</id>
         <url>https://jitpack.io</url>
+
+        <snapshots>
+            <updatePolicy>always</updatePolicy>
+        </snapshots>
     </repository>
   ...
 </repositories>
