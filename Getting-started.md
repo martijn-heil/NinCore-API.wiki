@@ -1,20 +1,27 @@
 You should add the NinCore API as an maven dependency.
 First add the repository;
 ```
-<repository>
-    <id>nincore-api-repo</id>
-    <url>https://raw.github.com/martijn-heil/NinCore-API/mvn-repo/</url>
-</repository>
+<repositories>
+  ...
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+  ...
+</repositories>
 ```
 
 Then add the dependency;
 ```
-<dependency>
-    <groupId>me.ninjoh</groupId>
-    <artifactId>NinCore-API</artifactId>
-    <version>1.0-SNAPSHOT</version>
-    <scope>provided</scope>
-</dependency>
+<dependencies>
+  ...
+    <dependency>
+        <groupId>tk.martijn-heil</groupId>
+        <artifactId>NinCore-API</artifactId>
+        <version>-SNAPSHOT</version>
+    </dependency>
+  ....
+</dependencies>
 ```
 
 Now you can use all features the NinCore API provides.
