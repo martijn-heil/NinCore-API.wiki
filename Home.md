@@ -4,4 +4,4 @@ Note that the documentation here is based off the standard NinCore API implement
 
 ##### Warning! The NinCore and NinCore-API projects are not nearly done yet! They are currently extremely unstable and may have backwards incompatible changes at any time without any notice!
 
-##### I made this project for my private usage, I do not really intend on other people using this. You may use it at your own risk, however.
+##### I made this project for my personal usage, I do not really intend on other people using this. You may use it at your own risk, however.
