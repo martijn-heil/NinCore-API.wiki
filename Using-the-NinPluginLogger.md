@@ -12,7 +12,7 @@ public class MyPlugin extends NinCorePlugin
     {
         this.getNinLogger(ChatColor.GREEN.toString() + "I like coloured log")
 
-        // You may also use the LogColor enum for semantic coloring.
+        // You may also use the LogColor enum for semantic colouring.
         this.getNinLogger(LogColor.BAD.toString() + "This is bad :(")
     }
 }
