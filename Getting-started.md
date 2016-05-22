@@ -23,7 +23,7 @@ Then add the dependency;
         <artifactId>NinCore-API</artifactId>
         <version>-SNAPSHOT</version>
     </dependency>
-  ....
+  ...
 </dependencies>
 ```
 
